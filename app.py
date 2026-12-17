@@ -56,8 +56,7 @@ if submitted:
 
     prediction = model.predict(X)[0]
 
-    # Si la cible a été transformée avec log1p
-    prix = np.expm1(prediction)
+    prix = model.predict(X)[0]
 
     st.success(
         f"Prix estimé : {prix:,.0f} FCFA"
