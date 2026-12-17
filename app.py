@@ -9,9 +9,9 @@ import numpy as np
 # ----------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="Laptop Price Prediction",
+    page_title="Prediction Prix Ordinateurs",
     page_icon="💻",
-    layout="wide"
+    layout="centered"
 )
 
 # ----------------------------------------------------------------------
