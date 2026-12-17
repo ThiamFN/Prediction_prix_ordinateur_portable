@@ -162,3 +162,9 @@ with onglet2:
             )
         except Exception as e:
             st.error(f"Erreur lors du traitement du fichier : {e}")
+
+
+
+
+       
+
